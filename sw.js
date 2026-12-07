@@ -1,5 +1,5 @@
-const VERSION = 'lab-v1';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'xlsx.js', 'manifest.webmanifest',
+const VERSION = 'lab-v2';
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'lock.js', 'xlsx.js', 'manifest.webmanifest',
   
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {

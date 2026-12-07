@@ -1,4 +1,6 @@
 import { readTable, guessNameColumn, cleanNames, buildXlsx } from './xlsx.js';
+import { gate } from './lock.js';
+gate('دفتر المختبر', '#00695c');
 
 /* =========================================================
    دفتر المختبر — نسخة الويب (آيفون/أندرويد/حاسوب)
